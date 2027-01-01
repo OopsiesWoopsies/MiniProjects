@@ -65,6 +65,7 @@ function drawTrail() {
 
 let lastX;
 let lastY;
+myCanvas.focus();
 
 requestAnimationFrame(drawTrail);
 
@@ -79,4 +80,39 @@ myCanvas.addEventListener("mousemove", (event) => {
 myCanvas.addEventListener("mouseenter", (event) => {
   lastX = event.clientX;
   lastY = event.clientY;
+});
+
+myCanvas.addEventListener("keydown", (event) => {
+  switch (event.key) {
+    case "1":
+      colourIndex = 0;
+      break;
+    case "2":
+      colourIndex = 1;
+      break;
+    case "3":
+      colourIndex = 2;
+      break;
+    case "4":
+      colourIndex = 3;
+      break;
+    case "5":
+      colourIndex = 4;
+      break;
+    case "6":
+      colourIndex = 5;
+      break;
+    case "7":
+      colourIndex = 6;
+      break;
+    case "8":
+      colourIndex = 7;
+      break;
+    case "9":
+      colourIndex = 8;
+      break;
+    case "0":
+      colourIndex = 9;
+      break;
+  }
 });
