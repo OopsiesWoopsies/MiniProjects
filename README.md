@@ -10,14 +10,15 @@ A simplified paint tool on your browser. Useful when wanting a quick doodle.
 <ul>
   <li>Draw by holding down left click</li>
   <li>Erase by holding down right click</li>
-  <li>Clear the screen with middle click (mouse required)</li>
-  <li>Change colour with 0-9, being pink, black, red, orange, gold, green, lime, blue, cyan, and blueviolet respectively</li>
+  <li>Clear the screen with middle click (mouse required, unless set in trackpad settings)</li>
   <li>Canvas resizes as the window resizes and deletes anything that goes offscreen, but this feature will be replaced</li>
+  <li>Change colour with 0-9, being pink, black, red, orange, gold, green, lime, blue, cyan, and blueviolet respectively</li>
+  <li>Undo with ctrl + z, redo with ctrl + shift + z</li>
 </ul>
 
 <h2>🖌️CursorTrail</h2>
 
-A trail of circles follow your mouse and slowly fade over time</li>
+A trail of circles follow your mouse and slowly fade over time.
 
 <h3>✨Features</h3>
 <ul>
