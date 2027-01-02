@@ -16,9 +16,8 @@ A simplified paint tool on your browser. Useful when wanting a quick doodle.
 </ul>
 
 <h2>🖌️CursorTrail</h2>
-<ul>
-  <li>A trail of circles follow your mouse and slowly fade over time</li>
-</ul>
+
+A trail of circles follow your mouse and slowly fade over time</li>
 
 <h3>✨Features</h3>
 <ul>
