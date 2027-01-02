@@ -23,4 +23,6 @@ A simplified paint tool on your browser. Useful when wanting a quick doodle.
 <h3>✨Features</h3>
 <ul>
   <li>Trail of circles form as you move your cursor</li>
+  <li>Change colour with 0-9, being pink, black, red, orange, gold, green, lime, blue, cyan, and blueviolet respectively</li>
+  <li>That's it lol</li>
 </ul>
