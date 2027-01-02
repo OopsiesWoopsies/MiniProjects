@@ -5,6 +5,8 @@ myCanvas.width = window.innerWidth;
 myCanvas.height = window.innerHeight;
 
 const trailOfShapes = [];
+const circleRadius = 10;
+const circleLifetime = 200;
 
 const colours = [
   "pink",
@@ -72,7 +74,33 @@ requestAnimationFrame(drawTrail);
 myCanvas.addEventListener("mousemove", (event) => {
   x = event.offsetX;
   y = event.offsetY;
-  trailOfShapes.push(new CircleInfo(x, y, 200, colours[colourIndex], 10));
+
+  xDir = x - lastX;
+  yDir = y - lastY;
+
+  const length = Math.sqrt(xDir * xDir + yDir * yDir);
+  const normDir = [xDir / length, yDir / length];
+
+  trailOfShapes.push(
+    new CircleInfo(x, y, circleLifetime, colours[colourIndex], circleRadius),
+  );
+
+  const step = circleRadius;
+  const circleCount = parseInt(length / step);
+
+  for (let i = 1; i <= circleCount; i++) {
+    const xStep = lastX + step * i * normDir[0];
+    const yStep = lastY + step * i * normDir[1];
+    trailOfShapes.push(
+      new CircleInfo(
+        xStep,
+        yStep,
+        circleLifetime,
+        colours[colourIndex],
+        circleRadius,
+      ),
+    );
+  }
 
   [lastX, lastY] = [event.offsetX, event.offsetY];
 });
